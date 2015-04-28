@@ -1,4 +1,3 @@
-# home
 # Download
 # Maven
 # FAQ
